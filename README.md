@@ -1,6 +1,12 @@
 # EXP-5
 # EXP. NO. 5. 		ZENER DIODE CHARACTERISTICS AND ZENER AS VOLTAGE REGULATOR
 
+| **Name:** |Akash N B | **Reg. No.:** |26017368 |
+|---|---|---|---|
+| **Date:** |1-12-2026 | **Batch / Section:** | |
+
+---
+
 ## AIM
 To find the Zener Break down voltage regulation condition.
 
